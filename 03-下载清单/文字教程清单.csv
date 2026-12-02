@@ -1,0 +1,5 @@
+﻿title,publishedAt,tags,source,local_file,bytes
+一句话让AI完成CFD全流程：我的软件环境与AI配置,2026-11-22T15:39:15.048Z,CFD、ICEM、AI、MCP、开源,https://fivemins.vip/posts/6f66d7c8-493b-47a2-916d-5cda16eede2d,01-文字教程/01-软件环境与AI配置.md,15400
+AI 驱动流体仿真（CFD）全链路搭建指南：从 3D 建模到自动出片（开源主力 + ICEM/Fluent 进阶）,2026-11-22T19:02:33.689Z,CFD、OpenFOAM、ICEM、AI、环境搭建,https://fivemins.vip/posts/96c5efd2-4655-4334-a648-4dbdc8e74ac9,01-文字教程/02-CFD全链路搭建指南.md,16803
+AI 操控 ICEM vs AI 用 Python 画结构化网格：以气膜冷却叶片为例,2026-11-26T21:25:27.165Z,CFD、结构化网格、ICEM、AI,https://fivemins.vip/posts/95329972-f339-458f-94db-11503e5fd076,01-文字教程/03-AI操控ICEM与Python结构化网格对比.md,88123
+CFD-Studio 文件结构设计：多 AI Agent 协作下的流体仿真工作区架构,2026-11-27T18:15:37.396Z,CFD、AI、工程架构、OpenFOAM、工作流,https://fivemins.vip/posts/d25c1ca6-df8f-42f7-87b0-cbb386ef91ee,01-文字教程/04-CFD-Studio文件结构设计.md,452263

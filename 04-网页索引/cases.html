@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>案例 · fivemins · 离线索引</title><style>body{max-width:1080px;margin:32px auto;padding:0 20px;font:16px/1.75 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#20242a}a{color:#075db5}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;vertical-align:top}.archive-note{padding:12px 16px;background:#f4f6f8;border-left:4px solid #668}</style></head><body><p class="archive-note">来源：<a href="https://fivemins.vip/cases">https://fivemins.vip/cases</a>；归档日期：2026-12-02。这是静态索引，不执行原站脚本。</p><main class="section section-tint page-main" id="main">
+<div class="shell">
+<header class="page-head page-head-row">
+<div>
+<span class="section-index">案例</span>
+<h1 class="page-title">做过的仿真与网格</h1>
+</div>
+<p class="page-lede">仿真结果尽量拿实验、文献或理论值对照，偏差直接写在卡片上。网格数字都来自独立审计脚本：遍历全部单元，逐一检查 Jacobian、体积、重复面与边界完整性，不是软件自带报告的截图。带视频的案例，可以直接看 AI 干活的过程。</p>
+</header>
+<h2 class="case-group-title">全流程仿真 · 建模 → 网格 → 求解 → 后处理</h2>
+<div class="case-grid">
+<figure class="work" data-pan="tesla_patent_20261109">
+<div class="work-media"><img alt="特斯拉阀钩形尖端的 O 型边界层网格" height="736" loading="lazy" src="https://fivemins.vip/assets/case-tesla.webp" width="720"/></div>
+<figcaption>
+<span class="fig-no">Case 03</span>
+<h3>特斯拉阀 · 照 1920 年专利 Fig. 1</h3>
+<p>按专利图重建几何，所有壁面 13 层边界层，首层 0.01 mm。Fluent 层流计算正反两个方向的压差比 Di：Re 100 时完全不起作用，Re 2000 时反向阻力多出 45%。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>Di · Re 2000</dt><dd>1.45</dd></div>
+<div><dt>Di · Re 500</dt><dd>1.13</dd></div>
+<div><dt>Di · Re 100</dt><dd>1.00</dd></div>
+<div><dt>Re 2000 求解</dt><dd>层流瞬态</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体</dt><dd>1,977,480</dd></div>
+<div><dt>分块</dt><dd>156</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.559</dd></div>
+<div><dt>Fluent 最小正交质量</dt><dd>0.555</dd></div>
+</dl>
+<button class="case-video" data-play="BV1YaW86KEWq" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1wZGtCMxeM4qaDZONHt3KSw?pwd=3rfn">网盘下载 ↗</a><code> 提取码 3rfn</code></p></figure>
+<figure class="work" data-pan="dji9450_prop_20261108">
+<div class="work-media is-cover is-dark"><img alt="大疆 9450 桨叶翼尖涡 Q 准则等值面" height="732" loading="lazy" src="https://fivemins.vip/assets/case-prop.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 04</span>
+<h3>大疆 9450 桨叶 · 网格到实验对比</h3>
+<p>一句话启动，AI 自己找桨叶几何、画 180° 周期扇区网格（翼型外 O 型 + H 型），再用 Fluent MRF + k-ω SST 算静推力，和 Deters 等 2017 年的实验对比。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>拉力系数误差</dt><dd>1.1–4.4%</dd></div>
+<div><dt>转速 rpm</dt><dd>4000–8000</dd></div>
+<div><dt>对照实验</dt><dd>Deters 2017</dd></div>
+<div><dt>湍流模型</dt><dd>k-ω SST</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体</dt><dd>2,750,560</dd></div>
+<div><dt>分块</dt><dd>118</dd></div>
+<div><dt>负 Jacobian 单元</dt><dd>0</dd></div>
+<div><dt>周期扇区</dt><dd>180°</dd></div>
+</dl>
+<button class="case-video" data-play="BV1MyWn6TEZL" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1Y9R3OvFOP8cmP2xBsVABZQ?pwd=vns9">网盘下载 ↗</a><code> 提取码 vns9</code></p></figure>
+<figure class="work" data-pan="cylinder3d_re100_20261021">
+<div class="work-media is-cover"><img alt="圆柱绕流 Re=100 尾迹涡街涡量云图" height="540" loading="lazy" src="https://fivemins.vip/assets/work-cylinder.webp" width="960"/></div>
+<figcaption>
+<span class="fig-no">Case 11</span>
+<h3>三维圆柱绕流 Re = 100 · 连配音剪辑一起做完</h3>
+<p>FreeCAD 建模、ICEM 12 块 O-H 网格、Fluent 层流瞬态 6450 步、ParaView 后处理，最后用克隆音色配音剪成片。St 和 Cd 比文献值高约 3%，与 5% 阻塞比的影响量级一致。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>Strouhal 数 St</dt><dd>0.1694</dd></div>
+<div><dt>文献 St</dt><dd>0.164–0.165</dd></div>
+<div><dt>平均 Cd</dt><dd>1.383</dd></div>
+<div><dt>文献 Cd</dt><dd>1.33–1.35</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体</dt><dd>548,000</dd></div>
+<div><dt>分块</dt><dd>12</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.939</dd></div>
+<div><dt>Fluent 最小正交质量</dt><dd>0.77</dd></div>
+</dl>
+<button class="case-video" data-play="BV1zmnq6tEcj" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1BsJwJZ-IE3VW6v0EbNRzgA?pwd=kp4x">网盘下载 ↗</a><code> 提取码 kp4x</code></p></figure>
+<figure class="work" data-pan="coanda_steam_ball_20261121">
+<div class="work-media is-cover"><img alt="20° 倾斜蒸汽射流中乒乓球 6 块球壳 O 型重叠网格动态挖洞与流场截面" height="625" loading="lazy" src="https://fivemins.vip/assets/case-coanda-steam.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 15</span>
+<h3>高压锅蒸汽 · 乒乓球康达悬浮</h3>
+<p>101 块 20° 倾斜射流背景网格 + 6 块球壳 O-grid 组成 Overset 重叠网格。Fluent Coupled + 6DOF + 热蒸汽双组分浮力计算 1.0 s：球自动锁在射流下方做康达“气动弹簧”振荡，并顺时针自转。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>振荡频率</dt><dd>4.25 Hz</dd></div>
+<div><dt>理论频率</dt><dd>4.14 Hz</dd></div>
+<div><dt>偏差</dt><dd>2.6%</dd></div>
+<div><dt>自转转速</dt><dd>136.8 RPM</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体</dt><dd>517,968</dd></div>
+<div><dt>分块</dt><dd>107</dd></div>
+<div><dt>最小正交质量</dt><dd>0.758</dd></div>
+<div><dt>网格类型</dt><dd>Overset</dd></div>
+</dl>
+<button class="case-video" data-play="BV1DMyizUEZf" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1AqyhQbjIwB6j9KjNW535cg?pwd=e453">网盘下载 ↗</a><code> 提取码 e453</code></p></figure>
+<figure class="work" data-pan="gurney_flap_20261123">
+<div class="work-media is-cover is-dark"><img alt="NACA 0012 尾缘 2%c 格尼襟翼时均反向双涡与瞬态卡门涡街对比" height="1000" loading="lazy" src="https://fivemins.vip/assets/case-gurney-flap.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 16</span>
+<h3>F1 格尼襟翼 · 2%c 尾缘微挡片反常识增升</h3>
+<p>build123d 参数化生成 NACA 0012 基准与 2%c 格尼襟翼对照流体域，ICEM 17 块纯六面体网格（平均 y⁺ ≈ 0.52）。OpenFOAM v2512 pimpleFoam 瞬态求解并经 ANSYS Fluent 23.1 同网格交叉验证：α = 6° 时升力暴涨 75.6%，尾涡脱落主频精准命中 Jeffrey 等 2000 年风洞实验区间，100% 新增升力来自主翼面全域压差重分布。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>升力增幅 ΔCL</dt><dd>+75.6%</dd></div>
+<div><dt>尾涡主频 St_h</dt><dd>0.145</dd></div>
+<div><dt>风洞实验 St_h</dt><dd>0.14–0.16</dd></div>
+<div><dt>Fluent 交叉验证</dt><dd>+69.9%</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体</dt><dd>88,936</dd></div>
+<div><dt>分块</dt><dd>17</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.830</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.796</dd></div>
+</dl>
+<button class="case-video" data-play="BV1AiyQz1EEU" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1UrDIgR_x17ZdQtlIdrYOSw?pwd=835m">网盘下载 ↗</a><code> 提取码 835m</code></p></figure>
+<figure class="work" data-pan="deepseek_whale_swim">
+<div class="work-media is-cover is-dark"><img alt="DeepSeek 蓝色大肥鱼三维动网格自推进与反卡门涡环 Q 准则等值面" height="900" loading="lazy" src="https://fivemins.vip/assets/case-deepseek-whale.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 17</span>
+<h3>DeepSeek 蓝色大肥鱼 · 三维动网格自推进与巡航平衡</h3>
+<p>解析光滑 SDF 构建全水密 1 m 蓝色大肥鱼（中性浮力 51.18 kg），Gmsh 生成 33.1 万动态四面体网格。ANSYS Fluent 2023 R1 结合 Spring 光顺 + 统一局部重构 + 并行 DEFINE_GRID_MOTION UDF 双方法独立验证（1,280 步零负体积）：静水池 3.12 s 自由游出 2.30 倍体长、极曲线外推 1.4306 m/s，随体坐标系实测巡航平衡 1.4310 m/s，双方法吻合度 99.97%。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>巡航平衡速度</dt><dd>1.431 m/s</dd></div>
+<div><dt>双方法吻合度</dt><dd>99.97%</dd></div>
+<div><dt>巡航 St / U/c</dt><dd>0.489 / 0.458</dd></div>
+<div><dt>自由游动位移</dt><dd>2.30 L</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>四面体单元</dt><dd>331,103</dd></div>
+<div><dt>平均偏斜度</dt><dd>0.230</dd></div>
+<div><dt>雷诺数 Re</dt><dd>1.42×10⁶</dd></div>
+<div><dt>负体积单元</dt><dd>0</dd></div>
+</dl>
+<button class="case-video" data-play="BV1v11cz8EV8" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1PGMkCvzFp6YznuOYRrEj_A?pwd=bbbs">网盘下载 ↗</a><code> 提取码 bbbs</code></p></figure>
+<figure class="work" data-pan="gpu_coldplate_pinfin_20261125">
+<div class="work-media is-cover is-dark"><img alt="AI 算力芯片液冷板 8 直通道与 32 交错针肋流固共形六面体网格及共轭传热温度场对比" height="900" loading="lazy" src="https://fivemins.vip/assets/case-gpu-coldplate.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 19</span>
+<h3>AI 芯片液冷板 · 直通道 vs 交错针肋共轭传热</h3>
+<p>build123d 参数化构建 64×44×8 mm 纯铜液冷板双方案（A 组 8 直通道 1,098 块 / 23.5 万六面体 vs B 组 32 交错针肋 1,372 块 / 30.5 万六面体，逐颗针肋局部 9 块 O-Grid，流固交界面 30,912 面 1:1 零插值共形，贴体径向误差 ≤ 0.38 μm）。ANSYS Fluent 23.1 完成 400 W 稳态与 24 s 瞬态共轭传热 A/B 对照：交错针肋湿壁面积少 10.6%，等效对流换热系数 h_eff 依然提升 +42.6%、压降仅增 +7.0%，却因芯片正中稀疏无肋空区使峰值结温反高 0.73 °C。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>等效换热 h_eff</dt><dd>+42.6%</dd></div>
+<div><dt>流固壁温降</dt><dd>−3.17 K</dd></div>
+<div><dt>总压降 ΔP</dt><dd>+7.0%</dd></div>
+<div><dt>峰值结温 T_max</dt><dd>60.80 vs 60.06 °C</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>六面体（针肋）</dt><dd>305,184</dd></div>
+<div><dt>分块（针肋）</dt><dd>1,372</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.595</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.536</dd></div>
+</dl>
+<button class="case-video" data-play="BV1rAykzjEKf" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/19pOLHMjySerRRoqqhwKtaQ?pwd=yzec">网盘下载 ↗</a><code> 提取码 yzec</code></p></figure>
+<figure class="work" data-pan="pc_airflow_baffle_20261129">
+<div class="work-media is-cover is-dark"><img alt="标准 ATX 中塔风冷主机半透明 3D 机箱与 0 元 2 块快递纸板风道流固耦合温度场对比" height="1000" loading="lazy" src="https://fivemins.vip/assets/case-pc-baffle.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 21</span>
+<h3>0 元快递纸板主机风道 · 8 组全机流固耦合优化</h3>
+<p>build123d 参数化构建标准前网孔 ATX 中塔（420×185×450 mm，满载 473.5 W = 150 W 双塔 CPU + 300 W 现代尾部吹透三风扇 GPU + VRM/M.2/RAM 守门员），ANSYS Fluent 23.1 用 84–87 万全共形 Mosaic Poly-Hexcore 网格 + 精确隐式 P-Q 风扇曲线 + 非热平衡双温多孔散热模型完成 8 组 CHT 仿真与 AI 两轮闭环寻优。结果揭示加装 2 把顶部排风扇因顶前偷风仅降 0.4 °C，直觉水平隔板堵死显卡吹透口导致 GPU 反升 +4.10 °C；而单条 42 mm 侧裙边即可令 GPU 降 3.30 °C，AI 终极 2 块纸板（仅 1 道 90° 折痕）以 1000 RPM 静音态实现 CPU −2.82 °C / GPU −1.91 °C / 显卡后扇吸气 −14.4 °C / VRM −6.79 °C，降温达加顶扇的 5–6 倍并拿下裸机 1500 RPM 八成以上收益，附 1:1 A4 实尺裁切图纸。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>2 块纸板 vs 加顶扇</dt><dd>CPU −2.82 / GPU −1.91 °C（5–6×）</dd></div>
+<div><dt>单条 42 mm 侧裙边</dt><dd>GPU −3.30 °C（吸气 −12.1 °C）</dd></div>
+<div><dt>直觉水平隔板翻车</dt><dd>GPU +4.10 °C（堵死吹透）</dd></div>
+<div><dt>1000 RPM 静音收益</dt><dd>逼平裸机 1500 RPM（省 ~8.8 dBA）</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>多面体-六面体单元</dt><dd>839,614–874,000</dd></div>
+<div><dt>最小正交质量</dt><dd>0.0742</dd></div>
+<div><dt>全局能量守恒误差</dt><dd>0.06–0.43%</dd></div>
+<div><dt>完整对照算例</dt><dd>8 组 CHT</dd></div>
+</dl>
+<button class="case-video" data-play="BV1N213z6EDh" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1Y2OCOmkSB21ItwfNKML-lw?pwd=e7mq">网盘下载 ↗</a><code> 提取码 e7mq</code></p></figure>
+<figure class="work" data-pan="space_datacenter_thermal_20261129">
+<div class="work-media is-cover is-dark"><img alt="SpaceX AI1 概念算力卫星两块双面辐射板的共轭传热温度场" height="900" loading="lazy" src="https://fivemins.vip/assets/case-space-datacenter.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 22</span>
+<h3>马斯克太空算力卫星 AI1 · 真空里 120 kW 怎么排掉</h3>
+<p>按公开信息搭建 SpaceX AI1 概念模型（120 kW、两块 3 × 14.3 m 双面铝辐射板、每块 20 根 10 mm 方管 U 形回路），Python 直接生成 73 万流固共形纯六面体网格，在 Fluent 23.1 中把水流（k-ω SST）、铝板导热与外表面辐射放在一起算共轭传热，700 km 轨道的地球红外与太阳照射折算为等效热沉，并迭代冷却水入口温度使单块板恰好排出 60 kW。结论：马斯克的 1,400 W/m² 面积预算物理上可行，但整条冷却回路要跑在 70–85 °C；姿态失误让板面对日，入口要抬到近 99 °C，GPU 结温余量非常紧。概念推演，非 SpaceX 真实设计。</p>
+<dl class="metrics is-result" data-label="结果">
+<div><dt>单块板排热</dt><dd>59.7 kW（目标 60 kW）</dd></div>
+<div><dt>冷却水 入→出（刀锋对日）</dt><dd>84.0 → 69.1 °C</dd></div>
+<div><dt>板面平均 / 最高</dt><dd>68.8 / 83.6 °C</dd></div>
+<div><dt>板面对日（姿态失误）</dt><dd>入口 98.9 °C，板温 +15 °C</dd></div>
+</dl>
+<dl class="metrics" data-label="网格">
+<div><dt>流固共形六面体</dt><dd>734,384</dd></div>
+<div><dt>流体 / 固体</dt><dd>379,712 / 354,672</dd></div>
+<div><dt>能量不平衡</dt><dd>≈ 0%</dd></div>
+<div><dt>对照算例</dt><dd>2 种姿态</dd></div>
+</dl>
+<button class="case-video" data-play="BV1kX11zYEJT" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1O3mtcZ1BnrOnwfzLp8ChQQ?pwd=5huv">网盘下载 ↗</a><code> 提取码 5huv</code></p></figure>
+</div>
+<h2 class="case-group-title">结构化网格 · 代表案例</h2>
+<div class="case-grid">
+<figure class="work" data-pan="223_Co1">
+<div class="work-media"><img alt="18 叶片离心叶轮整圈多块结构化六面体网格" height="824" loading="lazy" src="https://fivemins.vip/assets/work-impeller.webp" width="1200"/></div>
+<figcaption>
+<span class="fig-no">Case 01</span>
+<h3>离心叶轮流体域 · 18 叶片整圈</h3>
+<p>C-H 叶栅拓扑，叶顶间隙层贯通，相邻流道共用周期顶点，不是拼接。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>2,811,888</dd></div>
+<div><dt>分块</dt><dd>900</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.313</dd></div>
+<div><dt>周期面节点偏差</dt><dd>1.2×10⁻⁷ mm</dd></div>
+</dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1PSebFwhySuIORApPSGfw_A?pwd=chsg">网盘下载 ↗</a><code> 提取码 chsg</code></p></figure>
+<figure class="work" data-pan="shell_tube_hx_20261030">
+<div class="work-media"><img alt="管壳式换热器壳程六面体网格，接管与管束局部" height="733" loading="lazy" src="https://fivemins.vip/assets/case-hx.webp" width="1100"/></div>
+<figcaption>
+<span class="fig-no">Case 02</span>
+<h3>管壳式换热器 · 壳程流体域</h3>
+<p>52 根换热管、5 块弓形折流板。优化接管颈部的 O 型网格后，最差单元从 0.224 提到 0.505，超过手绘网格的 0.45。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>1,742,592</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.505</dd></div>
+<div><dt>管程网格</dt><dd>2,116,608</dd></div>
+<div><dt>管程 det 最小</dt><dd>0.504</dd></div>
+</dl>
+<button class="case-video" data-play="BV1dFsy67EVy" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1RaYO6-yXx0U-wQqrbYJ4_w?pwd=sip4">网盘下载 ↗</a><code> 提取码 sip4</code></p></figure>
+<figure class="work" data-pan="stairmand_cyclone_20261107">
+<div class="work-media"><img alt="Stairmand 旋风分离器入口截面 O 型网格" height="900" loading="lazy" src="https://fivemins.vip/assets/case-stairmand.webp" width="900"/></div>
+<figcaption>
+<span class="fig-no">Case 05</span>
+<h3>Stairmand 旋风分离器 · 纯六面体</h3>
+<p>2×2 外凸核心 + 3 层 O 型环，从排气管到锥体全程共形。切向入口的零度尖缝在 1 mm 处截成小台阶，用楔形块衔接。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>1,147,712</dd></div>
+<div><dt>分块</dt><dd>118</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.822</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.689</dd></div>
+</dl>
+<button class="case-video" data-play="BV1Lg476yEga" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1NyUSIOn0T4MuLBc9Pws4bg?pwd=444k">网盘下载 ↗</a><code> 提取码 444k</code></p></figure>
+<figure class="work" data-pan="helix_rect_duct_20261027">
+<div class="work-media"><img alt="矩形截面螺旋风管全六面体网格" height="750" loading="lazy" src="https://fivemins.vip/assets/case-helix.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 06</span>
+<h3>矩形截面螺旋风管 · 1.5 圈</h3>
+<p>截面 50 × 40 mm，螺旋半径 150 mm、螺距 120 mm，两端接切向直段。几何全部闭式解析，不从 CAD 导入。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>284,160</dd></div>
+<div><dt>分块</dt><dd>43</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.929</dd></div>
+<div><dt>体积偏差</dt><dd>−0.051%</dd></div>
+</dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1Fhgoy9QA0n7RB6ZjD3aVvw?pwd=82hr">网盘下载 ↗</a><code> 提取码 82hr</code></p></figure>
+<figure class="work" data-pan="dsh-tesla">
+<div class="work-media"><img alt="Tesla 型 D-valve 腔室内绕泪滴岛的环形网格，按 scaled Jacobian 着色" height="930" loading="lazy" src="https://fivemins.vip/assets/case-dvalve.webp" width="1080"/></div>
+<figcaption>
+<span class="fig-no">Case 13</span>
+<h3>Tesla 型 D-valve · 5 级腔室</h3>
+<p>2.5D 平面流体域，每个腔室绕悬浮泪滴岛做 8 块环形网格，侧壁与解析边界偏差 0.00092 mm。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>258,560</dd></div>
+<div><dt>分块</dt><dd>46</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.652</dd></div>
+<div><dt>体积偏差</dt><dd>−0.026%</dd></div>
+</dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1wXEVWmIsU_9uJD4fBjfVeA?pwd=wu7g">网盘下载 ↗</a><code> 提取码 wu7g</code></p></figure>
+<figure class="work" data-pan="dsh_shell_tube_hx">
+<div class="work-media"><img alt="管壳式换热器壳程 z = 300 mm 截面网格，52 根换热管各自带 O 型网格" height="900" loading="lazy" src="https://fivemins.vip/assets/case-hx-shell-section.webp" width="900"/></div>
+<figcaption>
+<span class="fig-no">Case 14</span>
+<h3>管壳式换热器 · 给定 .tin 直接分块</h3>
+<p>不重新导入 STEP，以分好 Part 的 .tin 为输入。管束方格线正好落在折流板缺口线上，板体直接挖空，壁面就是块面。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>1,730,688</dd></div>
+<div><dt>分块</dt><dd>2,692</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.290</dd></div>
+<div><dt>体积偏差</dt><dd>+0.13%</dd></div>
+</dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/15PWrFNBq5gJ8nVm1Jbps7Q?pwd=c5t7">网盘下载 ↗</a><code> 提取码 c5t7</code></p></figure>
+<figure class="work" data-pan="turbo_volute_tongue_20261125">
+<div class="work-media is-cover is-dark"><img alt="非对称悬挑螺旋蜗壳 452 块全共形纯六面体网格与 2 mm 尖锐隔舌拓扑剖切" height="1000" loading="lazy" src="https://fivemins.vip/assets/case-turbo-volute.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 18</span>
+<h3>非对称悬挑螺旋蜗壳 · 2 mm 尖锐隔舌纯六面体</h3>
+<p>build123d 参数化构建涡轮增压器非对称悬挑蜗壳（平底背板、9.1× 线性扩压、R_t = 2.0 mm 解析圆弧隔舌与 140 mm 锥形纯圆出口）。ICEM 452 块全共形拓扑，隔舌尖端采用 3D-TFI 优化的 45° Hermite Y 型分流 + 贯通式 8 块 Butterfly O-Grid，全壁面首层 0.10 mm；OpenCASCADE 壳面贴体中位数 0.3 μm，最小内角 33.12°，体积偏差 −0.10%，全新会话重开再生完全一致。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>911,832</dd></div>
+<div><dt>分块</dt><dd>452</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.408</dd></div>
+<div><dt>det 2×2×2 最小</dt><dd>0.464</dd></div>
+</dl>
+<button class="case-video" data-play="BV1TGyCzFEM1" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1AgT1ByC7yFuarfXvRXpr9w?pwd=su4j">网盘下载 ↗</a><code> 提取码 su4j</code></p></figure>
+<figure class="work" data-pan="turbine_blade_filmcool_cht_20261126">
+<div class="work-media is-cover is-dark"><img alt="复合角气膜冷却扭转涡轮叶片 32 孔与三程蛇形内冷通道 519 万三域共形纯六面体结构化网格" height="900" loading="lazy" src="https://fivemins.vip/assets/case-turbine-blade.webp" width="1600"/></div>
+<figcaption>
+<span class="fig-no">Case 20</span>
+<h3>气膜冷却涡轮叶片 · 32 孔三域共形纯六面体</h3>
+<p>build123d 参数化构建扭转高压涡轮叶片周期叶栅（32 个 Ø0.8 mm 复合角斜气膜孔、三程蛇形内冷通道、0.6 mm 叶顶间隙）。AI 自研 2,800 行 Python 多块结构化网格生成器（旋转 O4H 主流 + 金属 O 环 + P1 蝶形/H 链内冷 + 每孔 29 块局部插块模板，牛顿法逐层精确求孔壁交线），生成 518.9 万节点全共形纯六面体；155,088 个流固耦合面一一对应、贴体距离 p99 0.008 μm、Fluent 周期自动配对且检查零报错。</p>
+<dl class="metrics">
+<div><dt>六面体</dt><dd>5,188,682</dd></div>
+<div><dt>结构块 / 气膜孔</dt><dd>1,258 / 32 孔</dd></div>
+<div><dt>最小 scaled Jacobian</dt><dd>0.237</dd></div>
+<div><dt>Fluent 最小正交质量</dt><dd>0.266</dd></div>
+</dl>
+<button class="case-video" data-play="BV16LyUzaEnG" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1v1kjbdpXJ3wcZBBNwsdMdQ?pwd=yjt9">网盘下载 ↗</a><code> 提取码 yjt9</code></p></figure>
+</div>
+<h2 class="case-group-title">经典拓扑与验证</h2>
+<div class="case-grid is-3">
+<figure class="work" data-pan="classic_cases_20261026">
+<div class="work-media"><img alt="NACA 0012 翼型 C 型网格近壁加密" height="507" loading="lazy" src="https://fivemins.vip/assets/work-naca.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 07</span>
+<h3>NACA 0012 · C 型网格</h3>
+<dl class="metrics"><div><dt>六面体</dt><dd>345,600</dd></div><div><dt>最小 SJ</dt><dd>0.92</dd></div><div><dt>y⁺</dt><dd>≈ 1</dd></div></dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1WlhVGTdZcOufvQIqc91K_w?pwd=2ihj">网盘下载 ↗</a><code> 提取码 2ihj</code></p></figure>
+<figure class="work" data-pan="classic_cases_20261026">
+<div class="work-media"><img alt="90 度弯管蝶形 O 型网格截面" height="675" loading="lazy" src="https://fivemins.vip/assets/work-elbow.webp" width="900"/></div>
+<figcaption>
+<span class="fig-no">Case 08</span>
+<h3>90° 弯管 · 蝶形 O 型</h3>
+<dl class="metrics"><div><dt>六面体</dt><dd>227,328</dd></div><div><dt>最小 SJ</dt><dd>0.82</dd></div><div><dt>分块</dt><dd>15</dd></div></dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1WlhVGTdZcOufvQIqc91K_w?pwd=2ihj">网盘下载 ↗</a><code> 提取码 2ihj</code></p></figure>
+<figure class="work" data-pan="classic_cases_20261026">
+<div class="work-media"><img alt="异径三通嵌套 O 型网格" height="625" loading="lazy" src="https://fivemins.vip/assets/work-tee.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 09</span>
+<h3>异径三通 · 嵌套 O 型</h3>
+<dl class="metrics"><div><dt>六面体</dt><dd>307,200</dd></div><div><dt>相贯线偏差</dt><dd>0.005 mm</dd></div><div><dt>分块</dt><dd>30</dd></div></dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1WlhVGTdZcOufvQIqc91K_w?pwd=2ihj">网盘下载 ↗</a><code> 提取码 2ihj</code></p></figure>
+<figure class="work" data-pan="Separator_claude">
+<div class="work-media"><img alt="旋风分离器 44 块六面体分块拓扑" height="558" loading="lazy" src="https://fivemins.vip/assets/work-separator.webp" width="1000"/></div>
+<figcaption>
+<span class="fig-no">Case 10</span>
+<h3>旋风分离器 · 从零设计的 44 块</h3>
+<dl class="metrics"><div><dt>六面体</dt><dd>397,056</dd></div><div><dt>分块</dt><dd>44</dd></div><div><dt>连通域</dt><dd>1</dd></div></dl>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1fnH5GjJIWnwwkmojojJoRQ?pwd=e25j">网盘下载 ↗</a><code> 提取码 e25j</code></p></figure>
+<figure class="work" data-pan="cylinder_ogrid_20261029">
+<div class="work-media"><img alt="圆柱端面 5 块 O 型网格" height="700" loading="lazy" src="https://fivemins.vip/assets/case-cylinder-ogrid.webp" width="700"/></div>
+<figcaption>
+<span class="fig-no">Case 12</span>
+<h3>圆柱 O 型网格 · 教程实战</h3>
+<dl class="metrics"><div><dt>六面体</dt><dd>35,840</dd></div><div><dt>分块</dt><dd>5</dd></div><div><dt>拓扑</dt><dd>蝶形 O 型</dd></div></dl>
+<button class="case-video" data-play="BV1pLxc6GE6G" type="button"><span aria-hidden="true" class="play"></span>看过程视频</button>
+</figcaption>
+<p><a href="https://pan.baidu.com/s/1QhqRxhOfaoyNBUlwnVMB3A?pwd=jfva">网盘下载 ↗</a><code> 提取码 jfva</code></p></figure>
+</div>
+<div class="work-foot">
+<a class="button button-dark" href="https://mesh.fivemins.vip/submit">需要网格或仿真方案？提交几何 <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</main></body></html>

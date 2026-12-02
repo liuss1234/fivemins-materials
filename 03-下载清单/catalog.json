@@ -1,0 +1,508 @@
+{
+  "archived_at": "2026-12-02",
+  "source": "https://fivemins.vip",
+  "tutorials": [
+    {
+      "title": "一句话让AI完成CFD全流程：我的软件环境与AI配置",
+      "publishedAt": "2026-11-22T15:39:15.048Z",
+      "tags": "CFD、ICEM、AI、MCP、开源",
+      "source": "https://fivemins.vip/posts/6f66d7c8-493b-47a2-916d-5cda16eede2d",
+      "local_file": "01-文字教程/01-软件环境与AI配置.md",
+      "bytes": 15400
+    },
+    {
+      "title": "AI 驱动流体仿真（CFD）全链路搭建指南：从 3D 建模到自动出片（开源主力 + ICEM/Fluent 进阶）",
+      "publishedAt": "2026-11-22T19:02:33.689Z",
+      "tags": "CFD、OpenFOAM、ICEM、AI、环境搭建",
+      "source": "https://fivemins.vip/posts/96c5efd2-4655-4334-a648-4dbdc8e74ac9",
+      "local_file": "01-文字教程/02-CFD全链路搭建指南.md",
+      "bytes": 16803
+    },
+    {
+      "title": "AI 操控 ICEM vs AI 用 Python 画结构化网格：以气膜冷却叶片为例",
+      "publishedAt": "2026-11-26T21:25:27.165Z",
+      "tags": "CFD、结构化网格、ICEM、AI",
+      "source": "https://fivemins.vip/posts/95329972-f339-458f-94db-11503e5fd076",
+      "local_file": "01-文字教程/03-AI操控ICEM与Python结构化网格对比.md",
+      "bytes": 88123
+    },
+    {
+      "title": "CFD-Studio 文件结构设计：多 AI Agent 协作下的流体仿真工作区架构",
+      "publishedAt": "2026-11-27T18:15:37.396Z",
+      "tags": "CFD、AI、工程架构、OpenFOAM、工作流",
+      "source": "https://fivemins.vip/posts/d25c1ca6-df8f-42f7-87b0-cbb386ef91ee",
+      "local_file": "01-文字教程/04-CFD-Studio文件结构设计.md",
+      "bytes": 452263
+    }
+  ],
+  "netdisk_resources": [
+    {
+      "case": "",
+      "category": "工具包与案例文件",
+      "title": "AI × ICEM 结构化网格工具包",
+      "description": "让 AI Agent（Claude Code / Antigravity / Codex / Cursor / DeepSeek Harness）控制 ICEM CFD 划结构化网格的便携工具包：",
+      "pwd": "u9xt",
+      "url": "https://pan.baidu.com/s/1aoinOBCqyUpLhu-_mIjAIA?pwd=u9xt",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "",
+      "category": "工具包与案例文件",
+      "title": "Agent × ICEM × Fluent 全流程案例",
+      "description": "三维圆柱绕流 Re = 100：AI 自己建模、画 ICEM 结构化网格、跑 Fluent、做后处理，最后剪成视频。整个过程的文件都在包里。",
+      "pwd": "uvpu",
+      "url": "https://pan.baidu.com/s/1Vf3UkBpmfhzZKypzDu9RAQ?pwd=uvpu",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "",
+      "category": "工具包与案例文件",
+      "title": "ICEM 蜗壳式旋风分离器网格划分",
+      "description": "41 分钟手工划分视频教程的配套文件，跟着视频一步步做。",
+      "pwd": "dndn",
+      "url": "https://pan.baidu.com/s/1YuPp_yEiBj4fRfhaYWfTxw?pwd=dndn",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "01",
+      "category": "案例网格文件",
+      "title": "离心叶轮流体域 · 18 叶片整圈",
+      "description": "C-H 叶栅拓扑，叶顶间隙层贯通，281 万六面体。",
+      "pwd": "chsg",
+      "url": "https://pan.baidu.com/s/1PSebFwhySuIORApPSGfw_A?pwd=chsg",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "02",
+      "category": "案例网格文件",
+      "title": "管壳式换热器 · 壳程与管程",
+      "description": "52 根换热管、5 块折流板，壳程与管程两套网格及各版本迭代。",
+      "pwd": "sip4",
+      "url": "https://pan.baidu.com/s/1RaYO6-yXx0U-wQqrbYJ4_w?pwd=sip4",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "03",
+      "category": "案例网格文件",
+      "title": "特斯拉阀 · 1920 年专利 Fig. 1",
+      "description": "全壁面 13 层边界层，含按专利重建几何的脚本。",
+      "pwd": "3rfn",
+      "url": "https://pan.baidu.com/s/1wZGtCMxeM4qaDZONHt3KSw?pwd=3rfn",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "04",
+      "category": "案例网格文件",
+      "title": "大疆 9450 桨叶 · 180° 周期扇区",
+      "description": "翼型外 O 型 + H 型，含桨叶几何生成脚本。",
+      "pwd": "vns9",
+      "url": "https://pan.baidu.com/s/1Y9R3OvFOP8cmP2xBsVABZQ?pwd=vns9",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "05",
+      "category": "案例网格文件",
+      "title": "Stairmand 旋风分离器 · 纯六面体",
+      "description": "2×2 外凸核心 + 3 层 O 型环，切向入口楔形块衔接。",
+      "pwd": "444k",
+      "url": "https://pan.baidu.com/s/1NyUSIOn0T4MuLBc9Pws4bg?pwd=444k",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "06",
+      "category": "案例网格文件",
+      "title": "矩形截面螺旋风管 · 1.5 圈",
+      "description": "几何全部闭式解析生成，43 块。",
+      "pwd": "82hr",
+      "url": "https://pan.baidu.com/s/1Fhgoy9QA0n7RB6ZjD3aVvw?pwd=82hr",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "07–09",
+      "category": "案例网格文件",
+      "title": "经典拓扑合集",
+      "description": "NACA 0012 C 型、90° 弯管蝶形 O 型、异径三通嵌套 O 型，含参数扫描。",
+      "pwd": "2ihj",
+      "url": "https://pan.baidu.com/s/1WlhVGTdZcOufvQIqc91K_w?pwd=2ihj",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "10",
+      "category": "案例网格文件",
+      "title": "旋风分离器 · 从零设计的 44 块",
+      "description": "不加载既有 Blocking，从包围盒一步步切出 44 块。",
+      "pwd": "e25j",
+      "url": "https://pan.baidu.com/s/1fnH5GjJIWnwwkmojojJoRQ?pwd=e25j",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "11",
+      "category": "案例网格文件",
+      "title": "圆柱绕流 Re = 100 · 全链路",
+      "description": "建模、网格、求解设置与后处理脚本。",
+      "pwd": "kp4x",
+      "url": "https://pan.baidu.com/s/1BsJwJZ-IE3VW6v0EbNRzgA?pwd=kp4x",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "12",
+      "category": "案例网格文件",
+      "title": "圆柱 O 型网格 · 教程实战",
+      "description": "5 块蝶形 O 型，35,840 六面体。",
+      "pwd": "jfva",
+      "url": "https://pan.baidu.com/s/1QhqRxhOfaoyNBUlwnVMB3A?pwd=jfva",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "13",
+      "category": "案例网格文件",
+      "title": "Tesla 型 D-valve · 5 级腔室",
+      "description": "每个腔室绕泪滴岛 8 块环形网格，含 STEP 实体与 Fluent 网格。",
+      "pwd": "wu7g",
+      "url": "https://pan.baidu.com/s/1wXEVWmIsU_9uJD4fBjfVeA?pwd=wu7g",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "14",
+      "category": "案例网格文件",
+      "title": "管壳式换热器 · 给定 .tin 直接分块",
+      "description": "直接以分好 Part 的 .tin 为几何输入划壳程结构化网格。",
+      "pwd": "c5t7",
+      "url": "https://pan.baidu.com/s/15PWrFNBq5gJ8nVm1Jbps7Q?pwd=c5t7",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "15",
+      "category": "案例网格文件",
+      "title": "高压锅蒸汽 · 乒乓球康达悬浮",
+      "description": "101 块倾斜射流背景网格 + 6 块球壳 O-grid、建块与求解脚本、实测图表及讲解成片。",
+      "pwd": "e453",
+      "url": "https://pan.baidu.com/s/1AqyhQbjIwB6j9KjNW535cg?pwd=e453",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "16",
+      "category": "案例网格文件",
+      "title": "F1 格尼襟翼 · NACA 0012 + 2%c 微挡片",
+      "description": "build123d 参数化模型、ICEM 17/18 块纯六面体网格与 VTK 审计、OpenFOAM URANS 及 Fluent 交叉验证全套脚本与图表。",
+      "pwd": "835m",
+      "url": "https://pan.baidu.com/s/1UrDIgR_x17ZdQtlIdrYOSw?pwd=835m",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "17",
+      "category": "案例网格文件",
+      "title": "DeepSeek 蓝色大肥鱼 · 三维自推进仿真",
+      "description": "解析 SDF 建模脚本与水密 STL、33.1 万 Gmsh 动态四面体网格、静水池与随体系双套并行 UDF 源码、完整力与速度时程及验证图表。",
+      "pwd": "bbbs",
+      "url": "https://pan.baidu.com/s/1PGMkCvzFp6YznuOYRrEj_A?pwd=bbbs",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "18",
+      "category": "案例网格文件",
+      "title": "非对称悬挑螺旋蜗壳 · 2 mm 尖锐隔舌",
+      "description": "水密参数化 STEP 几何与 build123d 源码、ICEM 452 块全共形工程（.prj / .tin / .blk / .uns，91.2 万六面体）、VTK 与 OpenCASCADE 壳面审计报告及高清剖面图版。",
+      "pwd": "su4j",
+      "url": "https://pan.baidu.com/s/1AgT1ByC7yFuarfXvRXpr9w?pwd=su4j",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "19",
+      "category": "案例网格文件",
+      "title": "AI 芯片液冷板 · 直通道 vs 交错针肋",
+      "description": "build123d 双方案 STEP 与源码、ICEM 流固 1:1 共形工程（.prj / .tin / .blk / .uns，1,098 与 1,372 块纯六面体）、Fluent 400 W 稳态 CHT 算例（.cas.h5 / .dat.h5）及稳瞬态数据与图表。",
+      "pwd": "yzec",
+      "url": "https://pan.baidu.com/s/19pOLHMjySerRRoqqhwKtaQ?pwd=yzec",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "20",
+      "category": "案例网格文件",
+      "title": "气膜冷却涡轮叶片 · 32 孔与蛇形内冷",
+      "description": "build123d 三域水密 STEP 与几何源码、AI 编写 2,800 行 Python 多块结构化网格生成器源码、519 万六面体网格（blade_cht.msh.gz / .cas.h5）、独立六面体与 Fluent 审计报告及高清图版。",
+      "pwd": "yjt9",
+      "url": "https://pan.baidu.com/s/1v1kjbdpXJ3wcZBBNwsdMdQ?pwd=yjt9",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "21",
+      "category": "案例网格文件",
+      "title": "0 元快递纸板主机风道 · ATX 中塔全机仿真",
+      "description": "含 3 页 1:1 A4 实尺打印裁切 PDF 图纸（带 50 mm 核验标尺）、build123d 参数化主机与隔板 STEP/源码、Fluent Meshing 全共形脚本、精确隐式 P-Q 风扇求解器与 8 组对照 CSV 数据图表。",
+      "pwd": "e7mq",
+      "url": "https://pan.baidu.com/s/1Y2OCOmkSB21ItwfNKML-lw?pwd=e7mq",
+      "status": "公开可查看；下载需百度网盘登录"
+    },
+    {
+      "case": "22",
+      "category": "案例网格文件",
+      "title": "马斯克太空算力卫星 AI1 · 辐射板散热",
+      "description": "build123d 整星与辐射板 STEP 与源码、Python 体素化共形六面体网格生成器、Fluent 批处理与入口温度迭代脚本、刀锋对日终态算例（.cas.h5 / .dat.h5）、两种姿态的结果 JSON、20 根管冷却水沿程温度 CSV 与图表。",
+      "pwd": "5huv",
+      "url": "https://pan.baidu.com/s/1O3mtcZ1BnrOnwfzLp8ChQQ?pwd=5huv",
+      "status": "公开可查看；下载需百度网盘登录"
+    }
+  ],
+  "videos": [
+    {
+      "section": "演示",
+      "date": "2026-11-30",
+      "duration_seconds": 237,
+      "ai": "claude-code",
+      "title": "马斯克的太空AI卫星怎么散热？我用Fluent算了一遍，冷却水竟要84°C",
+      "summary": "按公开信息搭建 SpaceX AI1 概念算力卫星（120 kW、两块 3 × 14.3 m 双面辐射板），AI（Claude Code）用 Python 直接生成 73 万流固共形六面体网格，在 Fluent 23.1 中计算水流、铝板导热与外表面辐射的共轭传热：要做到马斯克说的 1,400 W/m²，冷却水得 84 °C 进、69 °C 出；姿态失误让板面对日，入口要抬到近 99 °C。另含全板管内流动、截面网格与尖端真实流线动画。",
+      "url": "https://www.bilibili.com/video/BV1kX11zYEJT/",
+      "cover": "https://fivemins.vip/assets/bili-BV1kX11zYEJT.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-29",
+      "duration_seconds": 279,
+      "ai": "gemini",
+      "title": "0元快递纸板，降温竟赢过花钱加2把风扇？",
+      "summary": "满载 473.5 W 标准国民 ATX 中塔主机（150 W 双塔风冷 CPU + 300 W 尾部吹透三风扇 GPU + VRM/M.2/RAM 守门员），在 Fluent 23.1 用 84–87 万全共形网格 + 真实 P-Q 风扇曲线跑完 8 组流固耦合仿真与 AI 两轮闭环寻优：花钱加装 2 把顶部排风扇因顶前偷风仅降 0.4 °C，直觉水平隔板堵死显卡吹透口反升 +4.10 °C；而 0 元单条 42 mm 防回流侧裙边即可令 GPU 直降 3.30 °C，终极 2 块纸板（1 道 90° 折痕）全面吊打加顶扇 5–6 倍，1000 RPM 静音态拿下裸机 1500 RPM 八成以上降温收益，附 1:1 A4 实尺裁切图纸。",
+      "url": "https://www.bilibili.com/video/BV1N213z6EDh/",
+      "cover": "https://fivemins.vip/assets/bili-BV1N213z6EDh.webp"
+    },
+    {
+      "section": "视频教程",
+      "date": "2026-11-28",
+      "duration_seconds": 241,
+      "ai": "",
+      "title": "别再瞎摸索！AI自动化仿真保姆级食用指南",
+      "summary": "按「教程 → 资料 → 案例与演示」的顺序拆解 fivemins.vip 个人网站完整上手路线：从环境选型、搭建指南、CFD-Studio 文件结构设计到 2026-11-27 便携版 AI × ICEM 工具包与公开工程包，并把底层「可脚本化软件 + 数字自检 + AGENTS 规约」闭环扩展到结构力学、电磁、多体与分子动力学等通用数值模拟场景。",
+      "url": "https://www.bilibili.com/video/BV1vz1bzMEPT/",
+      "cover": "https://fivemins.vip/assets/bili-BV1vz1bzMEPT.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-27",
+      "duration_seconds": 210,
+      "ai": "claude-code",
+      "title": "AI 一手包办 Fluent 流固耦合：519 万六面体网格算涡轮叶片气膜冷却",
+      "summary": "基于上期 519 万三域共形纯六面体网格（BV16LyUzaEnG），AI（Claude Code）全程编写 TUI 脚本并运行 Fluent 2023R1 完成 1500 K 燃气 / 金属 / 650 K 冷却空气三域稳态流固耦合（SST k-ω，1000 步，22 核约 3 小时）：金属最高 1394 K 位于无冷却尾缘根部、平均 1171 K，32 个气膜孔全部正向出流，质量与热量守恒均闭合。",
+      "url": "https://www.bilibili.com/video/BV1be1nzzENh/",
+      "cover": "https://fivemins.vip/assets/bili-BV1be1nzzENh.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-26",
+      "duration_seconds": 167,
+      "ai": "claude-code",
+      "title": "没开ICEM，AI自己写程序画气膜孔叶片",
+      "summary": "复合角气膜冷却扭转涡轮叶片（32 个 Ø0.8 mm 斜孔 + 三程蛇形内冷 + 0.6 mm 叶顶间隙），AI 编写 2,800 行 Python 参数化多块结构化网格生成器（每孔 29 块局部插块模板）：518.9 万三域共形纯六面体、15.5 万流固耦合面一一对应、min SJ 0.237、Fluent 最小正交质量 0.266。",
+      "url": "https://www.bilibili.com/video/BV16LyUzaEnG/",
+      "cover": "https://fivemins.vip/assets/bili-BV16LyUzaEnG.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-26",
+      "duration_seconds": 225,
+      "ai": "gemini",
+      "title": "AI硬刚涡轮蜗壳，老网格工程师看呆了",
+      "summary": "针对非对称悬挑涡轮增压器螺旋蜗壳与 2 mm 尖锐圆角隔舌，代码驱动 ICEM 452 块全共形拓扑生成 91.2 万纯六面体：最小角 33.12°、det 0.464、VTK min SJ 0.408、OpenCASCADE 贴体中位数 0.3 μm。",
+      "url": "https://www.bilibili.com/video/BV1TGyCzFEM1/",
+      "cover": "https://fivemins.vip/assets/bili-BV1TGyCzFEM1.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-25",
+      "duration_seconds": 200,
+      "ai": "gemini",
+      "title": "AI画网格：1372块液冷板算完我傻了",
+      "summary": "400 W AI 算力芯片液冷板流固 1:1 共形纯六面体 A/B 对比（8 直通道 1,098 块 vs 32 交错针肋 1,372 块、30.5 万单元、min SJ 0.595）：交错针肋换热系数 h_eff 暴涨 +42.6%、压降仅增 +7.0%，却因芯片正中稀疏无肋空区使峰值结温反高 0.73 °C。",
+      "url": "https://www.bilibili.com/video/BV1rAykzjEKf/",
+      "cover": "https://fivemins.vip/assets/bili-BV1rAykzjEKf.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-24",
+      "duration_seconds": 166,
+      "ai": "gemini",
+      "title": "把DeepSeek蓝色大肥鱼扔水里，它能游多快？",
+      "summary": "水密 1 m DeepSeek 蓝色大肥鱼三维动网格自推进（33.1 万四面体 + Spring 光顺与 Unified Remeshing，1,280 步零负体积）：静水槽 7.8 周期自由游出 2.30 倍体长、外推巡航 1.4306 m/s，随体系实测 1.4310 m/s，双方法吻合度 99.97%。",
+      "url": "https://www.bilibili.com/video/BV1v11cz8EV8/",
+      "cover": "https://fivemins.vip/assets/bili-BV1v11cz8EV8.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-24",
+      "duration_seconds": 134,
+      "ai": "gemini",
+      "title": "一块 2 厘米的小铁片，让机翼升力多了 75%",
+      "summary": "尾缘加一块 2% 弦长的格尼襟翼（Gurney flap），6° 攻角下升力 +75.6%，阻力 +96%。增加的升力几乎全部来自主翼的压力重分布，挡片自己的升力约为 0。",
+      "url": "https://www.bilibili.com/video/BV1AiyQz1EEU/",
+      "cover": "https://fivemins.vip/assets/bili-BV1AiyQz1EEU.webp"
+    },
+    {
+      "section": "视频教程",
+      "date": "2026-11-23",
+      "duration_seconds": 635,
+      "ai": "claude-code",
+      "title": "这次真要教会你：一句话让AI自动完成CFD数值模拟全流程",
+      "summary": "讲清楚一句话让 AI 自动完成建模、网格划分、数值模拟和后处理背后的两件事：软件环境怎么选，AI 与 MCP 工具链怎么配置。",
+      "url": "https://www.bilibili.com/video/BV1L2yLzAEi6/",
+      "cover": "https://fivemins.vip/media/bili-BV1L2yLzAEi6.webp?v=1795376376144"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-22",
+      "duration_seconds": 396,
+      "ai": "gemini",
+      "title": "一句话让 Gemini 完成高压锅热蒸汽吹乒乓球仿真｜51.8 万纯六面体 Overset + 6DOF + 自动剪辑配音",
+      "summary": "ICEM 107 块、51.8 万纯六面体 Overset 重叠网格 + Fluent 6DOF 刚体耦合与热蒸汽浮力，实测康达气动弹簧 4.25 Hz（理论 4.14 Hz）与 136.8 RPM 自转。",
+      "url": "https://www.bilibili.com/video/BV1DMyizUEZf/",
+      "cover": "https://fivemins.vip/assets/bili-BV1DMyizUEZf.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-17",
+      "duration_seconds": 168,
+      "ai": "claude-code",
+      "title": "AI画的质量较好的工业换热器结构网格：能不能打败人工？",
+      "summary": "让 AI 画工业换热器的结构化网格，再拿来和人工划分的质量正面对比。",
+      "url": "https://www.bilibili.com/video/BV1dFsy67EVy/",
+      "cover": "https://fivemins.vip/assets/bili-BV1dFsy67EVy.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-09",
+      "duration_seconds": 101,
+      "ai": "claude-code",
+      "title": "特斯拉阀真能单向？反着走阻力 +45%，但低速完全失效｜AI 照百年专利画网格 + Fluent",
+      "summary": "照着特斯拉 1920 年的专利图从几何画起：156 块、约 198 万六面体，全部壁面带边界层，再用 Fluent 对比正反向阻力。",
+      "url": "https://www.bilibili.com/video/BV1YaW86KEWq/",
+      "cover": "https://fivemins.vip/assets/bili-BV1YaW86KEWq.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-08",
+      "duration_seconds": 171,
+      "ai": "claude-code",
+      "title": "一句话让 AI 完成大疆无人机桨叶数值模拟｜建模 → ICEM 结构化网格 → Fluent → 实验对比",
+      "summary": "只发了一句话，AI 自己找桨叶几何、画结构化网格、跑 Fluent，最后和实验数据对比。中途只问了两次方案选择。",
+      "url": "https://www.bilibili.com/video/BV1MyWn6TEZL/",
+      "cover": "https://fivemins.vip/assets/bili-BV1MyWn6TEZL.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-07",
+      "duration_seconds": 181,
+      "ai": "claude-code",
+      "title": "AI 操作 ICEM 从零画旋风分离器纯六面体网格｜118 块、115 万网格，切向入口零度尖缝怎么处理？",
+      "summary": "AI 驱动 ICEM 从零画 Stairmand 旋风分离器：118 块、115 万纯六面体，全程实机录屏，重点处理切向入口的零度尖缝。",
+      "url": "https://www.bilibili.com/video/BV1Lg476yEga/",
+      "cover": "https://fivemins.vip/assets/bili-BV1Lg476yEga.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-11-01",
+      "duration_seconds": 141,
+      "ai": "claude-code",
+      "title": "Opus 5.5 一句话自动绘制 ICEM 结构化网格",
+      "summary": "一句话提示，AI 在 ICEM 里完成块划分、关联、节点设置，一直到生成六面体网格。",
+      "url": "https://www.bilibili.com/video/BV1Pcxb6xEop/",
+      "cover": "https://fivemins.vip/assets/bili-BV1Pcxb6xEop.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-10-31",
+      "duration_seconds": 100,
+      "ai": "deepseek",
+      "title": "大肥鱼鱼脑过载_绘制换热器结构化网格失败",
+      "summary": "一次失败记录：DeepSeek harness 没能画出换热器的结构化网格。失败也留档。",
+      "url": "https://www.bilibili.com/video/BV1XCxz6iEo6/",
+      "cover": "https://fivemins.vip/assets/bili-BV1XCxz6iEo6.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-10-30",
+      "duration_seconds": 103,
+      "ai": "claude-code",
+      "title": "Agent绘制管壳式换热器ICEM结构化网格",
+      "summary": "Agent 在 ICEM 里画管壳式换热器的结构化网格。",
+      "url": "https://www.bilibili.com/video/BV1kdxY6PE2r/",
+      "cover": "https://fivemins.vip/assets/bili-BV1kdxY6PE2r.webp"
+    },
+    {
+      "section": "视频教程",
+      "date": "2026-10-29",
+      "duration_seconds": 129,
+      "ai": "deepseek",
+      "title": "deepseek harness绘制圆柱体网格（带工具教程）",
+      "summary": "用 DeepSeek harness 一句话画圆柱体结构化网格，附工具包和使用教程。",
+      "url": "https://www.bilibili.com/video/BV1pLxc6GE6G/",
+      "cover": "https://fivemins.vip/assets/bili-BV1pLxc6GE6G.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-10-23",
+      "duration_seconds": 44,
+      "ai": "claude-code",
+      "title": "opus一句话画出叶轮结构网格_老网格工程师都哭了",
+      "summary": "一句话画出叶轮的结构化网格。",
+      "url": "https://www.bilibili.com/video/BV1hjnY6AEwW/",
+      "cover": "https://fivemins.vip/assets/bili-BV1hjnY6AEwW.webp"
+    },
+    {
+      "section": "视频教程",
+      "date": "2026-10-21",
+      "duration_seconds": 262,
+      "ai": "claude-code",
+      "title": "AI自动建模、ICEM结构化网格、Fluent求解、后处理、剪视频、配音！！！",
+      "summary": "一句话让 AI 做三维圆柱绕流：建模、ICEM 结构化网格、Fluent 求解、后处理，连剪视频和配音也一起做完。",
+      "url": "https://www.bilibili.com/video/BV1zmnq6tEcj/",
+      "cover": "https://fivemins.vip/assets/bili-BV1zmnq6tEcj.webp"
+    },
+    {
+      "section": "演示",
+      "date": "2026-09-24",
+      "duration_seconds": 86,
+      "ai": "claude-code",
+      "title": "Agent操控ICEM画结构网格！！！",
+      "summary": "系列第一期：Agent 第一次直接操控 ICEM 画结构化网格。",
+      "url": "https://www.bilibili.com/video/BV1C2aw6hErA/",
+      "cover": "https://fivemins.vip/assets/bili-BV1C2aw6hErA.webp"
+    },
+    {
+      "section": "ICEM 手工教程",
+      "date": "2022-06-26",
+      "duration_seconds": 2483,
+      "ai": "",
+      "title": "【网格质量好】ICEM蜗壳式旋风分离器结构化网格划分",
+      "summary": "41 分钟完整实操，附模型文件。",
+      "url": "https://www.bilibili.com/video/BV1u34y1s7zL/",
+      "cover": "https://fivemins.vip/assets/bili-BV1u34y1s7zL.webp"
+    },
+    {
+      "section": "ICEM 手工教程",
+      "date": "2023-04-11",
+      "duration_seconds": 610,
+      "ai": "",
+      "title": "【蜗壳式】旋风分离器建模",
+      "summary": "",
+      "url": "https://www.bilibili.com/video/BV1i84y1T7X1/",
+      "cover": "https://fivemins.vip/assets/bili-BV1i84y1T7X1.webp"
+    },
+    {
+      "section": "ICEM 手工教程",
+      "date": "2023-08-25",
+      "duration_seconds": 1194,
+      "ai": "",
+      "title": "【圆柱入口】旋风分离器（简化版）",
+      "summary": "",
+      "url": "https://www.bilibili.com/video/BV1Hu411E7DV/",
+      "cover": "https://fivemins.vip/assets/bili-BV1Hu411E7DV.webp"
+    }
+  ],
+  "patent_status": "已从 USPTO 官方公开服务下载并校验 PDF 文件头：US1329559A-Tesla-Valvular-Conduit.pdf，557979 bytes",
+  "counts": {
+    "text_tutorials": 4,
+    "netdisk_packages": 23,
+    "videos": 25,
+    "demo_videos": 22,
+    "tutorial_videos": 7
+  },
+  "patent_source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/1329559"
+}
